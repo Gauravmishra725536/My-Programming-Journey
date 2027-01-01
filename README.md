@@ -1,26 +1,31 @@
-My Programming Journey 
+# My Programming Journey
 
-About Me
+## About Me
+I am a BTech Computer Science student passionate about programming and problem-solving.
 
-I am a BTech CSE student aspiring to become a Software Engineer.
-
-Skills
-
-- C
+## Programming Languages
+- C++
+- C (Basics)
 - Python (Basics)
-- C++ (Learning)
 
-Currently Learning
-
-- C++ Programming
+## Current Learning
 - Data Structures and Algorithms (DSA)
-- Problem Solving
+- Time Complexity
+- C++ Programming
 
-My Goal
+## My Goal 🎯
+My dream is to become a Software Engineer.
 
-To become a skilled Software Engineer and achieve my dream 
+## Daily Progress
+- Learning programming fundamentals.
+- Practicing DSA problems.
+- Improving problem-solving skills.
+- Building consistency every day.
 
-Progress
+## 2027 Goals
+- Complete DSA fundamentals.
+- Solve coding problems regularly.
+- Participate in a Hackathon.
+- Build meaningful projects.
 
-- Day 1: Hello World in C++
-- More programs coming soon!
+**Consistency is the key to success!**
